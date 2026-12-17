@@ -1,0 +1,38 @@
+# AIRCO — Game Concept
+
+**Theme:** Better Together  
+**Genre:** 2D Side-view Cooperative Sports Game  
+**Technology:** Python + Pygame  
+**Players:** 2 human players
+
+## Core Concept
+AIRCO is a two-player cooperative badminton game in which the objective is to achieve the longest possible rally. Unlike traditional badminton, the players aren't opponents competing to defeat each other. They work together to keep the shuttlecock airborne for as long as possible. Both players share a single rally score, and the game ends when the shuttlecock finally falls without being returned.
+
+## Gameplay
+The game features a simple 2D side-view badminton court with two human-controlled players on opposite sides of a net. Players can move, jump and hit the shuttlecock using keyboard controls. The rally counter tracks consecutive successful returns, and the ultimate objective is to beat the highest rally record.
+
+## Physics
+The shuttlecock follows simplified projectile motion based on Class 11 beginner-level physics. Air resistance is deliberately ignored. Its motion is governed by gravity, initial velocity and Newtonian mechanics:
+
+\[
+a_x=0,\qquad a_y=g
+\]
+
+\[
+x=x_0+u_xt,\qquad y=y_0+u_yt+\frac12gt^2
+\]
+
+Velocity and position are updated continuously through a physics simulation. When a player hits the shuttlecock, its initial velocity changes according to the hit. The physics should remain simple, understandable and tunable rather than attempting perfect real-world badminton simulation.
+
+## The Supernatural Element — The Ghost
+AIRCO has an unusual secret: sometimes, the shuttlecock behaves as though an invisible third player has hit it. Neither human player is responsible. The shuttlecock may unexpectedly accelerate, change trajectory or make an apparently impossible return. These interventions are deliberate supernatural occurrences, not physics bugs.
+
+The ghost is secretly a third teammate whose interventions help keep the rally alive. Its presence should initially be subtle and unexplained. As rallies become longer, its interventions can become increasingly obvious and ridiculous. Possibilities include mysterious trajectory corrections, phantom racket-hit sounds and, at exceptionally high rally counts, a brief appearance of a translucent ghost holding a badminton racket.
+
+The ghost should generally help rather than sabotage the players. Its existence is never explicitly explained; players should discover it through gameplay.
+
+## Development Scope
+The game is intended to be built in Python using Pygame. Development can begin with primitive shapes: two player rectangles, a court, a net and a circular shuttlecock. The main implementation challenges are projectile physics, player movement, racket-hit detection, collision handling and the ghost's supernatural interventions. Visual polish, animations and sound effects can follow once the basic rally mechanics work.
+
+## Central Identity
+AIRCO is about cooperation, shared achievement and an increasingly absurd badminton rally involving two humans and one extremely committed ghost.
