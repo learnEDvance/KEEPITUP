@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://bh15rtu0bns15"]
+
+[ext_resource type="Texture2D" uid="uid://bet358ctgiji5" path="res://assets/bomb.png" id="1_4kkau"]
+[ext_resource type="Script" uid="uid://e7ljalxlv485" path="res://scripts/bomb.gd" id="1_vpdcx"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_6bl7j"]
+friction = 0.0
+bounce = 1.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_4kkau"]
+radius = 24.0
+
+[node name="bomb" type="Node2D" unique_id=1388140228]
+
+[node name="RigidBody2D" type="RigidBody2D" parent="." unique_id=42306344]
+physics_material_override = SubResource("PhysicsMaterial_6bl7j")
+can_sleep = false
+continuous_cd = 2
+contact_monitor = true
+max_contacts_reported = 1
+script = ExtResource("1_vpdcx")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RigidBody2D" unique_id=2086276080]
+shape = SubResource("CircleShape2D_4kkau")
+
+[node name="Bomb" type="Sprite2D" parent="." unique_id=1128120662]
+texture = ExtResource("1_4kkau")
