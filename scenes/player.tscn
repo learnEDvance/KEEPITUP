@@ -3,12 +3,24 @@
 [ext_resource type="Texture2D" uid="uid://c7nxeno52fbag" path="res://assets/plr1png.png" id="1_3vyb7"]
 [ext_resource type="Script" uid="uid://byexk7gm3adc6" path="res://scripts/player.gd" id="1_g2els"]
 
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_vpdcx"]
+friction = 0.0
+bounce = 0.16
+
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_3vyb7"]
 size = Vector2(44, 64)
 
 [node name="player" type="CharacterBody2D" unique_id=1793808804]
 floor_stop_on_slope = false
 script = ExtResource("1_g2els")
+
+[node name="RigidBody2D" type="RigidBody2D" parent="." unique_id=2020412439]
+mass = 40.0
+physics_material_override = SubResource("PhysicsMaterial_vpdcx")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RigidBody2D" unique_id=1623013715]
+position = Vector2(-2, 0)
+shape = SubResource("RectangleShape2D_3vyb7")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=709728302]
 texture = ExtResource("1_3vyb7")
