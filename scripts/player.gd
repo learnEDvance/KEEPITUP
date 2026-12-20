@@ -1,17 +1,20 @@
-
 extends RigidBody2D
 
+@export var Lk:StringName='p1L'
+@export var Rk:StringName='p1R'
+@export var Uk:StringName='p1U'
+@export var texture:Texture2D
 var grounded = false
 
 func _ready():
+	$Sprite2D.texture=texture
 	print("alive")
 
-
 func _physics_process(delta: float) -> void:
-	var pxdir = Input.get_axis("p1L", "p1R")
+	var pxdir = Input.get_axis(Lk, Rk)
 	apply_central_impulse(Vector2(pxdir * 1000, 0))
 
-	if Input.is_action_just_pressed("p1U") and grounded:
+	if Input.is_action_just_pressed(Uk) and grounded:
 		apply_central_impulse(Vector2(0, -30000))
 
 

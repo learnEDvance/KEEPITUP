@@ -2,6 +2,8 @@
 
 [ext_resource type="PackedScene" uid="uid://bh15rtu0bns15" path="res://scenes/bomb.tscn" id="1_qptc5"]
 [ext_resource type="PackedScene" uid="uid://cr10asjiaaj7o" path="res://scenes/player.tscn" id="2_cgmbk"]
+[ext_resource type="Texture2D" uid="uid://c7nxeno52fbag" path="res://assets/plr1png.png" id="3_ia7jr"]
+[ext_resource type="Texture2D" uid="uid://36w8xlyvgyv" path="res://assets/plr2png.png" id="4_a8kw3"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_qptc5"]
 size = Vector2(1177, 97)
@@ -14,8 +16,16 @@ size = Vector2(195, 670)
 [node name="bomb" parent="." unique_id=1388140228 instance=ExtResource("1_qptc5")]
 position = Vector2(275, -256)
 
-[node name="player" parent="." unique_id=888327398 instance=ExtResource("2_cgmbk")]
-position = Vector2(292, 138)
+[node name="plr1" parent="." unique_id=1379159142 instance=ExtResource("2_cgmbk")]
+position = Vector2(-408, 237)
+texture = ExtResource("3_ia7jr")
+
+[node name="plr2" parent="." unique_id=587699044 instance=ExtResource("2_cgmbk")]
+position = Vector2(287, 256)
+Lk = &"p2L"
+Rk = &"p2R"
+Uk = &"p2U"
+texture = ExtResource("4_a8kw3")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1271833769]
 
