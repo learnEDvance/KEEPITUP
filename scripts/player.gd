@@ -1,25 +1,25 @@
-extends CharacterBody2D
 
+extends RigidBody2D
 
-const SPEED = 300.0
-const JUMP_VELOCITY = -600.0
+var grounded = false
+
+func _ready():
+	print("alive")
 
 
 func _physics_process(delta: float) -> void:
-	# Add the gravity.
-	if not is_on_floor():
-		velocity += get_gravity() * delta
+	var pxdir = Input.get_axis("p1L", "p1R")
+	apply_central_impulse(Vector2(pxdir * 1000, 0))
 
-	# Handle jump.
-	if Input.is_action_just_pressed("ui_accept") and is_on_floor():
-		velocity.y = JUMP_VELOCITY
+	if Input.is_action_just_pressed("p1U") and grounded:
+		apply_central_impulse(Vector2(0, -30000))
 
-	# Get the input direction and handle the movement/deceleration.
-	# As good practice, you should replace UI actions with custom gameplay actions.
-	var direction := Input.get_axis("ui_left", "ui_right")
-	if direction:
-		velocity.x = direction * SPEED
-	else:
-		velocity.x = move_toward(velocity.x, 0, SPEED)
 
-	move_and_slide()
+func _on_body_entered(body: Node) -> void:
+	if body.name == "botbound":
+		grounded = true
+
+
+func _on_body_exited(body: Node) -> void:
+	if body.name == "botbound":
+		grounded = false
