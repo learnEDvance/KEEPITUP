@@ -13,4 +13,5 @@ plr2 controls-arrow keys(movement)
 -The game is very incomplete. I couldnt even get a death screen ;(
 
 
-<video src="proof.mp4" controls width="100%"></video>
+![alt text](image.png)
+<video controls src="proof.mp4" title="Title"></video>
