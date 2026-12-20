@@ -16,11 +16,11 @@ size = Vector2(195, 670)
 [node name="bomb" parent="." unique_id=1388140228 instance=ExtResource("1_qptc5")]
 position = Vector2(275, -256)
 
-[node name="plr1" parent="." unique_id=1379159142 instance=ExtResource("2_cgmbk")]
+[node name="plr1" parent="." unique_id=1379159142 groups=["plrs"] instance=ExtResource("2_cgmbk")]
 position = Vector2(-408, 237)
 texture = ExtResource("3_ia7jr")
 
-[node name="plr2" parent="." unique_id=587699044 instance=ExtResource("2_cgmbk")]
+[node name="plr2" parent="." unique_id=587699044 groups=["plrs"] instance=ExtResource("2_cgmbk")]
 position = Vector2(287, 256)
 plr_id = 2
 Lk = &"p2L"
@@ -30,7 +30,7 @@ texture = ExtResource("4_a8kw3")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1271833769]
 
-[node name="botbound" type="StaticBody2D" parent="." unique_id=533624519]
+[node name="botbound" type="StaticBody2D" parent="." unique_id=533624519 groups=["plrs"]]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="botbound" unique_id=439891178]
 position = Vector2(3, 373)
