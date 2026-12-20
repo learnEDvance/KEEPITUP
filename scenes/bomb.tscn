@@ -10,7 +10,7 @@ bounce = 1.0
 [sub_resource type="CircleShape2D" id="CircleShape2D_j15uc"]
 radius = 24.0
 
-[node name="bomb" type="RigidBody2D" unique_id=207044555 groups=["game-over"]]
+[node name="bomb" type="RigidBody2D" unique_id=207044555]
 physics_material_override = SubResource("PhysicsMaterial_j15uc")
 gravity_scale = 0.2
 inertia = 1.19

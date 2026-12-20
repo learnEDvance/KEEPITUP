@@ -7,7 +7,7 @@
 friction = 0.0
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_3vyb7"]
-size = Vector2(42, 64)
+size = Vector2(71, 105)
 
 [node name="player" type="RigidBody2D" unique_id=1379159142]
 mass = 40.0
@@ -19,10 +19,11 @@ max_contacts_reported = 1
 script = ExtResource("1_g2els")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1805973852]
-position = Vector2(-1, 0)
+position = Vector2(-0.5, 0.5)
 shape = SubResource("RectangleShape2D_3vyb7")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=208044586]
+scale = Vector2(1.6875, 1.6875)
 texture = ExtResource("1_3vyb7")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]

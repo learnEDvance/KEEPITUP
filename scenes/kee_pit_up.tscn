@@ -22,6 +22,7 @@ texture = ExtResource("3_ia7jr")
 
 [node name="plr2" parent="." unique_id=587699044 instance=ExtResource("2_cgmbk")]
 position = Vector2(287, 256)
+plr_id = 2
 Lk = &"p2L"
 Rk = &"p2R"
 Uk = &"p2U"

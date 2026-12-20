@@ -1,5 +1,6 @@
 extends RigidBody2D
 
+@export var plr_id: int=1
 @export var Lk:StringName='p1L'
 @export var Rk:StringName='p1R'
 @export var Uk:StringName='p1U'
