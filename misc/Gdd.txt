@@ -8,17 +8,17 @@ If you dont, well god knows
 what'll happen.
 
 the back story is this-The entity is a wandering ghost who saw 2 dead kids in the park and pleaded to god to revive em. god agreed on the condition
-that they will have to keep a bomb in the air for 9999 secs to survive. else they die but go to heaven.
+that they will have to keep a bomb in the air for 676 secs to survive. else they die but go to heaven.
 
-GAMEPLAY:
-The game involves 2 players constantly hits a bomb to keep it in the air for as long as possible. While a mysterious force/entity randomly helps you.
-
-FEATURES:
-1.background:pixelated background of an abandoned park.
--L0:rotating sky loop of day and night. day/night cycle every 10mins.
--L1:park like picture with divider in between.
-2.player:
--roblox type blocky.
--has physics
--use wasd(for P1) and arrow keys(for P2)
--
+features:
+-end screen
+-start screen
+-guide
+-player barrier
+-bomb momentum change towards next player
+-bomb trajectory highlight
+-time tracking
+-art(beautify!!!!)
+-slowdown effects
+-death scene memeify
+-create win scenario
