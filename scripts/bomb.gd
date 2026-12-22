@@ -1,17 +1,14 @@
 extends RigidBody2D
-
-
-# Called when the node enters the scene tree for the first time.
+const plrjaan=preload('res://scripts/player.gd')
 func _ready() -> void:
-	pass # Replace with function body.
-
-
-# Called every frame. 'delta' is the elapsed time since the previous frame.
+	pass
 func _process(delta: float) -> void:
 	pass
-
-
 func _on_body_entered(body: Node2D) -> void:
 	if body.name=='botbound':
 		print('khatam')
-		
+	if body is plrjaan:
+		var plr=body as plrjaan
+		apply_central_impulse(Vector2(sign(global_position.x-plr.global_position.x)*500,-300))
+func _integrate_forces(state: PhysicsDirectBodyState2D) -> void:
+		state.linear_velocity=state.linear_velocity.limit_length(1000)
