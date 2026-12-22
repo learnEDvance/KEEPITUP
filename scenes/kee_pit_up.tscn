@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://cr10asjiaaj7o" path="res://scenes/player.tscn" id="2_cgmbk"]
 [ext_resource type="Texture2D" uid="uid://c7nxeno52fbag" path="res://assets/plr1png.png" id="3_ia7jr"]
 [ext_resource type="Texture2D" uid="uid://36w8xlyvgyv" path="res://assets/plr2png.png" id="4_a8kw3"]
+[ext_resource type="Texture2D" uid="uid://33wsku548u01" path="res://assets/plrdividerWIP.png" id="5_a8kw3"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_qptc5"]
 size = Vector2(1177, 97)
@@ -11,16 +12,19 @@ size = Vector2(1177, 97)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_cgmbk"]
 size = Vector2(195, 670)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ia7jr"]
+size = Vector2(22, 765)
+
 [node name="KEEPitUP" type="Node2D" unique_id=1613864530]
 
 [node name="bomb" parent="." unique_id=1388140228 instance=ExtResource("1_qptc5")]
 position = Vector2(275, -256)
 
-[node name="plr1" parent="." unique_id=1379159142 groups=["plrs"] instance=ExtResource("2_cgmbk")]
+[node name="plr1" parent="." unique_id=1379159142 instance=ExtResource("2_cgmbk")]
 position = Vector2(-408, 237)
 texture = ExtResource("3_ia7jr")
 
-[node name="plr2" parent="." unique_id=587699044 groups=["plrs"] instance=ExtResource("2_cgmbk")]
+[node name="plr2" parent="." unique_id=587699044 instance=ExtResource("2_cgmbk")]
 position = Vector2(287, 256)
 plr_id = 2
 Lk = &"p2L"
@@ -30,7 +34,7 @@ texture = ExtResource("4_a8kw3")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1271833769]
 
-[node name="botbound" type="StaticBody2D" parent="." unique_id=533624519 groups=["plrs"]]
+[node name="botbound" type="StaticBody2D" parent="." unique_id=533624519]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="botbound" unique_id=439891178]
 position = Vector2(3, 373)
@@ -53,3 +57,14 @@ shape = SubResource("RectangleShape2D_cgmbk")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="rightbound/leftbound" unique_id=1397035386]
 position = Vector2(-677, 11)
 shape = SubResource("RectangleShape2D_cgmbk")
+
+[node name="plrbound" type="StaticBody2D" parent="." unique_id=306732527]
+collision_layer = 2
+collision_mask = 3
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="plrbound" unique_id=1274953442]
+shape = SubResource("RectangleShape2D_ia7jr")
+
+[node name="Sprite2D" type="Sprite2D" parent="plrbound" unique_id=907812399]
+scale = Vector2(2.96875, 10.375001)
+texture = ExtResource("5_a8kw3")

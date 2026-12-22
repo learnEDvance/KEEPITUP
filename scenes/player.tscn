@@ -10,10 +10,12 @@ friction = 0.0
 size = Vector2(71, 105)
 
 [node name="player" type="RigidBody2D" unique_id=1379159142]
+collision_mask = 3
 mass = 40.0
 physics_material_override = SubResource("PhysicsMaterial_h2x5w")
 center_of_mass_mode = 1
 center_of_mass = Vector2(0, 32)
+continuous_cd = 2
 contact_monitor = true
 max_contacts_reported = 1
 script = ExtResource("1_g2els")

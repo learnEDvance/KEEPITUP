@@ -12,6 +12,8 @@ that they will have to keep a bomb in the air for 676 secs to survive. else they
 
 features:
 -end screen
+-fix the goddamn! plr movement! its trash
+-relift the player when it falls over to be sideways
 -start screen
 -guide
 -player barrier
