@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://llr7q2s03c5m"]
+
+[node name="guide" type="Control" unique_id=412012153]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=2101421057]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0

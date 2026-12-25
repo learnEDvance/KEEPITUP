@@ -10,8 +10,9 @@ plr2 controls-arrow keys(movement)
 -Ai was heavily used in untangling the mess that i found myself in.
 -Advisable to review the code thoroughly.
 -Please remoove ~30mins cause of unintended non-work stuff happening during the lapse periods.
--The game is very incomplete. I couldnt even get a death screen ;(
+-A very basic game loop is 'complete'(kind of).More will follow.
+-I have not committed often cause i need to juggle to a different app just for that.
+-Art is still in progress.
 
 
-![alt text](image.png)
-<video controls src="proof.mp4" title="Title"></video>
+<video controls src="demo.mp4" title="Title"></video>

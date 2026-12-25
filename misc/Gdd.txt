@@ -11,9 +11,8 @@ the back story is this-The entity is a wandering ghost who saw 2 dead kids in th
 that they will have to keep a bomb in the air for 676 secs to survive. else they die but go to heaven.
 
 features:
--end screen
--fix the goddamn! plr movement! its trash
--relift the player when it falls over to be sideways
+-end screen(kinda done)
+-relift the player when it falls over to be sideways(almost solved)
 -start screen
 -guide
 -player barrier
