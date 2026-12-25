@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://crwwy0kivlhju"]
+
+[node name="init" type="Control" unique_id=1346264693]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=423784313]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="TextureButton" type="TextureButton" parent="." unique_id=1061986418]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0

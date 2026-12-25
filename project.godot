@@ -119,7 +119,7 @@ p2R={
 "events": [Object(InputEventKey,
 "resource_local_to_scene": false,
 "resource_name": "",
-"device": 16,
+"device": -1,
 "window_id": 0,
 "alt_pressed": false,
 "shift_pressed": false,

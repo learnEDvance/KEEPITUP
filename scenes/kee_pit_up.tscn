@@ -6,11 +6,31 @@
 [ext_resource type="Texture2D" uid="uid://36w8xlyvgyv" path="res://assets/plr2png.png" id="4_a8kw3"]
 [ext_resource type="Texture2D" uid="uid://33wsku548u01" path="res://assets/plrdividerWIP.png" id="5_a8kw3"]
 
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_a8kw3"]
+friction = 0.09
+bounce = 0.18
+absorbent = true
+
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_qptc5"]
 size = Vector2(1177, 97)
 
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_msfv2"]
+friction = 0.09
+bounce = 0.18
+absorbent = true
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_kw225"]
+friction = 0.09
+bounce = 0.18
+absorbent = true
+
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_cgmbk"]
 size = Vector2(195, 670)
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_pqfjx"]
+friction = 0.09
+bounce = 0.18
+absorbent = true
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ia7jr"]
 size = Vector2(22, 765)
@@ -18,14 +38,14 @@ size = Vector2(22, 765)
 [node name="KEEPitUP" type="Node2D" unique_id=1613864530]
 
 [node name="bomb" parent="." unique_id=1388140228 instance=ExtResource("1_qptc5")]
-position = Vector2(275, -256)
+position = Vector2(291, 185)
 
 [node name="plr1" parent="." unique_id=1379159142 instance=ExtResource("2_cgmbk")]
-position = Vector2(-408, 237)
+position = Vector2(-379, 269)
 texture = ExtResource("3_ia7jr")
 
 [node name="plr2" parent="." unique_id=587699044 instance=ExtResource("2_cgmbk")]
-position = Vector2(287, 256)
+position = Vector2(293, 269)
 plr_id = 2
 Lk = &"p2L"
 Rk = &"p2R"
@@ -35,24 +55,28 @@ texture = ExtResource("4_a8kw3")
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1271833769]
 
 [node name="botbound" type="StaticBody2D" parent="." unique_id=533624519]
+physics_material_override = SubResource("PhysicsMaterial_a8kw3")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="botbound" unique_id=439891178]
 position = Vector2(3, 373)
 shape = SubResource("RectangleShape2D_qptc5")
 
 [node name="topbound" type="StaticBody2D" parent="botbound" unique_id=1318691350]
+physics_material_override = SubResource("PhysicsMaterial_msfv2")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="botbound/topbound" unique_id=1463844369]
 position = Vector2(-5.5, -374)
 shape = SubResource("RectangleShape2D_qptc5")
 
 [node name="rightbound" type="StaticBody2D" parent="." unique_id=1124865964]
+physics_material_override = SubResource("PhysicsMaterial_kw225")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="rightbound" unique_id=379323506]
 position = Vector2(676, -8)
 shape = SubResource("RectangleShape2D_cgmbk")
 
 [node name="leftbound" type="StaticBody2D" parent="rightbound" unique_id=168188287]
+physics_material_override = SubResource("PhysicsMaterial_pqfjx")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="rightbound/leftbound" unique_id=1397035386]
 position = Vector2(-677, 11)
