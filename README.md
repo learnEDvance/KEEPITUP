@@ -3,6 +3,8 @@ A very WIP game where you and your buddy(offline), try to keep a bomb in the air
 
 "YOU DIE"  :)
 
+Demo:https://edvance.itch.io/keepitup
+
 plr1 controls-wasd(movement)
 plr2 controls-arrow keys(movement)
 
